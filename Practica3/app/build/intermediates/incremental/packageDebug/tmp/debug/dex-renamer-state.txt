@@ -1,4 +1,4 @@
-#Wed Apr 08 17:52:38 ECT 2026
+#Wed Apr 08 18:01:27 ECT 2026
 base.0=/home/snayder/Escritorio/Moviles/ZunigaSnayder/Practica3/app/build/intermediates/dex/debug/mergeExtDexDebug/classes.dex
 base.1=/home/snayder/Escritorio/Moviles/ZunigaSnayder/Practica3/app/build/intermediates/dex/debug/mergeProjectDexDebug/0/classes.dex
 base.2=/home/snayder/Escritorio/Moviles/ZunigaSnayder/Practica3/app/build/intermediates/dex/debug/mergeProjectDexDebug/12/classes.dex
