@@ -24,12 +24,18 @@
     <string name="confirm_title">Are you sure?</string>
     <string name="contact_added">Contact added successfully.</string>
     <string name="contact_deleted">Contact deleted successfully.</string>
+    <string name="contact_deleted_undo">Contacto eliminado</string>
     <string name="contact_not_added">Contact could not be added.</string>
     <string name="contact_not_deleted">Contact could not be deleted.</string>
     <string name="contact_not_updated">Contact could not be updated.</string>
     <string name="contact_updated">Contact updated successfully.</string>
     <string name="empty_detail_message">Select a contact to see the details here.</string>
+    <string name="error_email_invalid">Enter a valid email address.</string>
     <string name="error_name_required">Name is required.</string>
+    <string name="error_phone_invalid">Phone must contain exactly 10 digits.</string>
+    <string name="error_phone_required">Phone is required.</string>
+    <string name="error_zip_invalid">ZIP code must contain exactly 5 digits.</string>
+    <string name="error_zip_required">ZIP code is required.</string>
     <string name="hint_city">City</string>
     <string name="hint_email">Email</string>
     <string name="hint_name_required">Name (Required)</string>
@@ -48,6 +54,7 @@
     <string name="menuitem_edit">Edit</string>
     <string name="not_provided">Not provided</string>
     <string name="save_contact">Save contact</string>
+    <string name="undo">DESHACER</string>
     <style name="TextAppearance.AddressBook.Label" parent="TextAppearance.Material3.LabelLarge">
         <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
     </style>

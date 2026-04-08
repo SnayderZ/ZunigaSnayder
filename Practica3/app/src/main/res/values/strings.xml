@@ -27,9 +27,16 @@
     <string name="contact_not_updated">Contact could not be updated.</string>
     <string name="contact_deleted">Contact deleted successfully.</string>
     <string name="contact_not_deleted">Contact could not be deleted.</string>
+    <string name="contact_deleted_undo">Contacto eliminado</string>
+    <string name="undo">DESHACER</string>
     <string name="add_contact">Add contact</string>
     <string name="save_contact">Save contact</string>
     <string name="empty_detail_message">Select a contact to see the details here.</string>
     <string name="not_provided">Not provided</string>
-    <string name="error_name_required">Name is required.</string>
+    <string name="error_name_required"> Nombre obligatorio.</string>
+    <string name="error_email_invalid">Ingrese un email valido.</string>
+    <string name="error_phone_required">Telefono requerido.</string>
+    <string name="error_phone_invalid">El telefono debe tener siempre 10 dijitos.</string>
+    <string name="error_zip_required">ZIP requerido.</string>
+    <string name="error_zip_invalid">ZIP debe tener 5 dijitos</string>
 </resources>

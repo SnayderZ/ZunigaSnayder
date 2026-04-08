@@ -4,60 +4,56 @@
         "source": "com.example.addressbook.app-main-38:/menu/contact_detail_menu.xml"
     },
     {
-        "merged": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-debug-36:/drawable_textview_border.xml.flat",
-        "source": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-main-38:/drawable/textview_border.xml"
+        "merged": "com.example.addressbook.app-debug-36:/drawable_ic_app_icon.xml.flat",
+        "source": "com.example.addressbook.app-main-38:/drawable/ic_app_icon.xml"
     },
     {
-        "merged": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-debug-36:/drawable_ic_app_icon.xml.flat",
-        "source": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-main-38:/drawable/ic_app_icon.xml"
+        "merged": "com.example.addressbook.app-debug-36:/drawable_ic_delete_24.xml.flat",
+        "source": "com.example.addressbook.app-main-38:/drawable/ic_delete_24.xml"
     },
     {
-        "merged": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-debug-36:/layout_fragment_contact_detail.xml.flat",
-        "source": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-main-38:/layout/fragment_contact_detail.xml"
+        "merged": "com.example.addressbook.app-debug-36:/layout_fragment_contact_detail.xml.flat",
+        "source": "com.example.addressbook.app-main-38:/layout/fragment_contact_detail.xml"
     },
     {
-        "merged": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-debug-36:/drawable_ic_edit_24.xml.flat",
-        "source": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-main-38:/drawable/ic_edit_24.xml"
+        "merged": "com.example.addressbook.app-debug-36:/drawable_ic_add_24.xml.flat",
+        "source": "com.example.addressbook.app-main-38:/drawable/ic_add_24.xml"
     },
     {
-        "merged": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-debug-36:/drawable_ic_add_24.xml.flat",
-        "source": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-main-38:/drawable/ic_add_24.xml"
+        "merged": "com.example.addressbook.app-debug-36:/drawable_ic_edit_24.xml.flat",
+        "source": "com.example.addressbook.app-main-38:/drawable/ic_edit_24.xml"
     },
     {
-        "merged": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-debug-36:/drawable_ic_save_24.xml.flat",
-        "source": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-main-38:/drawable/ic_save_24.xml"
+        "merged": "com.example.addressbook.app-debug-36:/layout_item_contact.xml.flat",
+        "source": "com.example.addressbook.app-main-38:/layout/item_contact.xml"
     },
     {
-        "merged": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-debug-36:/drawable_ic_delete_24.xml.flat",
-        "source": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-main-38:/drawable/ic_delete_24.xml"
+        "merged": "com.example.addressbook.app-debug-36:/layout-sw600dp_activity_main.xml.flat",
+        "source": "com.example.addressbook.app-main-38:/layout-sw600dp/activity_main.xml"
     },
     {
-        "merged": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-debug-36:/layout_fragment_empty_state.xml.flat",
-        "source": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-main-38:/layout/fragment_empty_state.xml"
+        "merged": "com.example.addressbook.app-debug-36:/drawable_ic_save_24.xml.flat",
+        "source": "com.example.addressbook.app-main-38:/drawable/ic_save_24.xml"
     },
     {
-        "merged": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-debug-36:/layout_fragment_add_edit_contact.xml.flat",
-        "source": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-main-38:/layout/fragment_add_edit_contact.xml"
+        "merged": "com.example.addressbook.app-debug-36:/layout_fragment_empty_state.xml.flat",
+        "source": "com.example.addressbook.app-main-38:/layout/fragment_empty_state.xml"
     },
     {
-        "merged": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-debug-36:/layout-sw600dp_activity_main.xml.flat",
-        "source": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-main-38:/layout-sw600dp/activity_main.xml"
+        "merged": "com.example.addressbook.app-debug-36:/layout_fragment_contacts_list.xml.flat",
+        "source": "com.example.addressbook.app-main-38:/layout/fragment_contacts_list.xml"
     },
     {
-        "merged": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-debug-36:/layout_fragment_contacts_list.xml.flat",
-        "source": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-main-38:/layout/fragment_contacts_list.xml"
+        "merged": "com.example.addressbook.app-debug-36:/layout_fragment_add_edit_contact.xml.flat",
+        "source": "com.example.addressbook.app-main-38:/layout/fragment_add_edit_contact.xml"
     },
     {
-        "merged": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-debug-36:/layout_activity_main.xml.flat",
-        "source": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-main-38:/layout/activity_main.xml"
+        "merged": "com.example.addressbook.app-debug-36:/layout_activity_main.xml.flat",
+        "source": "com.example.addressbook.app-main-38:/layout/activity_main.xml"
     },
     {
-        "merged": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-debug-36:/menu_contact_detail_menu.xml.flat",
-        "source": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-main-38:/menu/contact_detail_menu.xml"
-    },
-    {
-        "merged": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-debug-36:/layout_item_contact.xml.flat",
-        "source": "/home/snayder/.gradle/daemon/9.0.0/com.example.addressbook.app-main-38:/layout/item_contact.xml"
+        "merged": "com.example.addressbook.app-debug-36:/drawable_textview_border.xml.flat",
+        "source": "com.example.addressbook.app-main-38:/drawable/textview_border.xml"
     },
     {
         "merged": "com.example.addressbook.app-debug-36:/layout-land_activity_main.xml.flat",

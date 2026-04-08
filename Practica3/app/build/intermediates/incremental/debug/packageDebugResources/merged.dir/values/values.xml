@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="md_theme_light_background">#F9F9FF</color>
+    <color name="md_theme_light_onBackground">#1A1C1E</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_onPrimaryContainer">#001C3A</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_onSurface">#1A1C1E</color>
+    <color name="md_theme_light_onSurfaceVariant">#43474E</color>
+    <color name="md_theme_light_outline">#74777F</color>
+    <color name="md_theme_light_outlineVariant">#C4C7CF</color>
+    <color name="md_theme_light_primary">#245FA6</color>
+    <color name="md_theme_light_primaryContainer">#D4E3FF</color>
+    <color name="md_theme_light_secondary">#555F71</color>
+    <color name="md_theme_light_surface">#F9F9FF</color>
+    <color name="md_theme_light_surfaceContainerLowest">#FFFFFF</color>
+    <color name="md_theme_light_surfaceVariant">#E0E2EC</color>
+    <color name="seed">#0D47A1</color>
+    <string name="add_contact">Add contact</string>
+    <string name="app_name">Address Book</string>
+    <string name="button_cancel">Cancel</string>
+    <string name="button_delete">Delete</string>
+    <string name="confirm_message">This will permanently delete the contact.</string>
+    <string name="confirm_title">Are you sure?</string>
+    <string name="contact_added">Contact added successfully.</string>
+    <string name="contact_deleted">Contact deleted successfully.</string>
+    <string name="contact_deleted_undo">Contacto eliminado</string>
+    <string name="contact_not_added">Contact could not be added.</string>
+    <string name="contact_not_deleted">Contact could not be deleted.</string>
+    <string name="contact_not_updated">Contact could not be updated.</string>
+    <string name="contact_updated">Contact updated successfully.</string>
+    <string name="empty_detail_message">Select a contact to see the details here.</string>
+    <string name="error_email_invalid">Enter a valid email address.</string>
+    <string name="error_name_required">Name is required.</string>
+    <string name="error_phone_invalid">Phone must contain exactly 10 digits.</string>
+    <string name="error_phone_required">Phone is required.</string>
+    <string name="error_zip_invalid">ZIP code must contain exactly 5 digits.</string>
+    <string name="error_zip_required">ZIP code is required.</string>
+    <string name="hint_city">City</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_name_required">Name (Required)</string>
+    <string name="hint_phone">Phone</string>
+    <string name="hint_state">State</string>
+    <string name="hint_street">Street</string>
+    <string name="hint_zip">ZIP Code</string>
+    <string name="label_city">City</string>
+    <string name="label_email">Email</string>
+    <string name="label_name">Name</string>
+    <string name="label_phone">Phone</string>
+    <string name="label_state">State</string>
+    <string name="label_street">Street</string>
+    <string name="label_zip">ZIP Code</string>
+    <string name="menuitem_delete">Delete</string>
+    <string name="menuitem_edit">Edit</string>
+    <string name="not_provided">Not provided</string>
+    <string name="save_contact">Save contact</string>
+    <string name="undo">DESHACER</string>
+    <style name="TextAppearance.AddressBook.Label" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+    <style name="TextAppearance.AddressBook.ListItem" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+    <style name="TextAppearance.AddressBook.Name" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+    <style name="Theme.AddressBook" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/md_theme_light_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_light_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/md_theme_light_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_light_onPrimaryContainer</item>
+        <item name="colorSecondary">@color/md_theme_light_secondary</item>
+        <item name="colorOnSecondary">@color/md_theme_light_onSecondary</item>
+        <item name="android:colorBackground">@color/md_theme_light_background</item>
+        <item name="colorOnBackground">@color/md_theme_light_onBackground</item>
+        <item name="colorSurface">@color/md_theme_light_surface</item>
+        <item name="colorOnSurface">@color/md_theme_light_onSurface</item>
+        <item name="colorSurfaceVariant">@color/md_theme_light_surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/md_theme_light_onSurfaceVariant</item>
+        <item name="colorOutline">@color/md_theme_light_outline</item>
+        <item name="colorOutlineVariant">@color/md_theme_light_outlineVariant</item>
+        <item name="colorSurfaceContainerLowest">@color/md_theme_light_surfaceContainerLowest</item>
+        <item name="android:statusBarColor" ns1:targetApi="l">?attr/colorPrimary</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">false</item>
+    </style>
+    <style name="ThemeOverlay.AddressBook.Toolbar" parent="ThemeOverlay.Material3.ActionBar">
+        <item name="colorOnSurface">?attr/colorOnPrimary</item>
+        <item name="colorControlNormal">?attr/colorOnPrimary</item>
+        <item name="android:textColorPrimary">?attr/colorOnPrimary</item>
+        <item name="actionMenuTextColor">?attr/colorOnPrimary</item>
+    </style>
+    <style name="ThemeOverlay.AddressBook.Toolbar.Popup" parent="ThemeOverlay.Material3.Light">
+        <item name="android:textColorPrimary">?attr/colorOnSurface</item>
+        <item name="colorOnSurface">?attr/colorOnSurface</item>
+    </style>
+    <style name="Widget.AddressBook.ValueText" parent="@android:style/Widget.TextView">
+        <item name="android:background">@drawable/textview_border</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:minHeight">56dp</item>
+    </style>
+</resources>

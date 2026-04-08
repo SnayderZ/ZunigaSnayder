@@ -4,6 +4,7 @@ import android.content.Context;
 import android.os.Bundle;
 import android.text.Editable;
 import android.text.TextWatcher;
+import android.util.Patterns;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -38,6 +39,12 @@ public class AddEditContactFragment extends Fragment {
     private ContactEntity loadedContact;
 
     private TextInputLayout nameInputLayout;
+    private TextInputLayout phoneInputLayout;
+    private TextInputLayout emailInputLayout;
+    private TextInputLayout streetInputLayout;
+    private TextInputLayout cityInputLayout;
+    private TextInputLayout stateInputLayout;
+    private TextInputLayout zipInputLayout;
     private TextInputEditText nameEditText;
     private TextInputEditText phoneEditText;
     private TextInputEditText emailEditText;
@@ -84,6 +91,12 @@ public class AddEditContactFragment extends Fragment {
         isEditMode = contactId > 0;
 
         nameInputLayout = view.findViewById(R.id.nameInputLayout);
+        phoneInputLayout = view.findViewById(R.id.phoneInputLayout);
+        emailInputLayout = view.findViewById(R.id.emailInputLayout);
+        streetInputLayout = view.findViewById(R.id.streetInputLayout);
+        cityInputLayout = view.findViewById(R.id.cityInputLayout);
+        stateInputLayout = view.findViewById(R.id.stateInputLayout);
+        zipInputLayout = view.findViewById(R.id.zipInputLayout);
         nameEditText = view.findViewById(R.id.nameEditText);
         phoneEditText = view.findViewById(R.id.phoneEditText);
         emailEditText = view.findViewById(R.id.emailEditText);
@@ -93,7 +106,13 @@ public class AddEditContactFragment extends Fragment {
         zipEditText = view.findViewById(R.id.zipEditText);
         saveFab = view.findViewById(R.id.saveContactFab);
 
-        nameEditText.addTextChangedListener(new SimpleTextWatcher());
+        nameEditText.addTextChangedListener(new SimpleTextWatcher(nameInputLayout));
+        phoneEditText.addTextChangedListener(new SimpleTextWatcher(phoneInputLayout));
+        emailEditText.addTextChangedListener(new SimpleTextWatcher(emailInputLayout));
+        streetEditText.addTextChangedListener(new SimpleTextWatcher(streetInputLayout));
+        cityEditText.addTextChangedListener(new SimpleTextWatcher(cityInputLayout));
+        stateEditText.addTextChangedListener(new SimpleTextWatcher(stateInputLayout));
+        zipEditText.addTextChangedListener(new SimpleTextWatcher(zipInputLayout));
         saveFab.setOnClickListener(v -> saveContact());
         updateSaveButtonState();
 
@@ -126,22 +145,52 @@ public class AddEditContactFragment extends Fragment {
 
     private void saveContact() {
         String name = valueOf(nameEditText).trim();
+        String email = valueOf(emailEditText).trim();
+        String phone = valueOf(phoneEditText).trim();
+        String zip = valueOf(zipEditText).trim();
+        boolean isValid = true;
+
+        clearFormErrors();
+
         if (name.isEmpty()) {
             nameInputLayout.setError(getString(R.string.error_name_required));
-            updateSaveButtonState();
+            isValid = false;
+        }
+
+        if (!email.isEmpty() && !Patterns.EMAIL_ADDRESS.matcher(email).matches()) {
+            emailInputLayout.setError(getString(R.string.error_email_invalid));
+            isValid = false;
+        }
+
+        if (phone.isEmpty()) {
+            phoneInputLayout.setError(getString(R.string.error_phone_required));
+            isValid = false;
+        } else if (!phone.matches("\\d{10}")) {
+            phoneInputLayout.setError(getString(R.string.error_phone_invalid));
+            isValid = false;
+        }
+
+        if (zip.isEmpty()) {
+            zipInputLayout.setError(getString(R.string.error_zip_required));
+            isValid = false;
+        } else if (!zip.matches("\\d{5}")) {
+            zipInputLayout.setError(getString(R.string.error_zip_invalid));
+            isValid = false;
+        }
+
+        updateSaveButtonState();
+        if (!isValid) {
             return;
         }
 
-        nameInputLayout.setError(null);
-
         ContactEntity contact = new ContactEntity(
                 name,
-                valueOf(emailEditText),
-                valueOf(phoneEditText),
-                valueOf(streetEditText),
-                valueOf(cityEditText),
-                valueOf(stateEditText),
-                valueOf(zipEditText)
+                email,
+                phone,
+                valueOf(streetEditText).trim(),
+                valueOf(cityEditText).trim(),
+                valueOf(stateEditText).trim(),
+                zip
         );
 
         if (isEditMode) {
@@ -178,9 +227,21 @@ public class AddEditContactFragment extends Fragment {
     }
 
     private void updateSaveButtonState() {
-        boolean enabled = !valueOf(nameEditText).trim().isEmpty();
+        boolean enabled = !valueOf(nameEditText).trim().isEmpty()
+                && !valueOf(phoneEditText).trim().isEmpty()
+                && !valueOf(zipEditText).trim().isEmpty();
         saveFab.setEnabled(enabled);
         saveFab.setAlpha(enabled ? 1f : 0.5f);
+    }
+
+    private void clearFormErrors() {
+        nameInputLayout.setError(null);
+        emailInputLayout.setError(null);
+        phoneInputLayout.setError(null);
+        streetInputLayout.setError(null);
+        cityInputLayout.setError(null);
+        stateInputLayout.setError(null);
+        zipInputLayout.setError(null);
     }
 
     private String valueOf(TextInputEditText editText) {
@@ -189,6 +250,12 @@ public class AddEditContactFragment extends Fragment {
     }
 
     private final class SimpleTextWatcher implements TextWatcher {
+        private final TextInputLayout targetLayout;
+
+        private SimpleTextWatcher(TextInputLayout targetLayout) {
+            this.targetLayout = targetLayout;
+        }
+
         @Override
         public void beforeTextChanged(CharSequence s, int start, int count, int after) {
         }
@@ -199,8 +266,8 @@ public class AddEditContactFragment extends Fragment {
 
         @Override
         public void afterTextChanged(Editable s) {
-            if (nameInputLayout.getError() != null && s != null && s.length() > 0) {
-                nameInputLayout.setError(null);
+            if (targetLayout.getError() != null) {
+                targetLayout.setError(null);
             }
             updateSaveButtonState();
         }

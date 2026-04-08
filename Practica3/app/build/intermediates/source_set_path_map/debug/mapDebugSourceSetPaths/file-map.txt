@@ -30,9 +30,9 @@ com.example.addressbook.app-jetified-appcompat-resources-1.7.1-28 /home/snayder/
 com.example.addressbook.app-jetified-activity-1.8.1-29 /home/snayder/.gradle/caches/9.0.0/transforms/e29d6efee10984275c1aab4dd98e0627/transformed/jetified-activity-1.8.1/res
 com.example.addressbook.app-cardview-1.0.0-30 /home/snayder/.gradle/caches/9.0.0/transforms/f585c7bdd3f39f629bd9c5d719518d72/transformed/cardview-1.0.0/res
 com.example.addressbook.app-room-runtime-2.6.1-31 /home/snayder/.gradle/caches/9.0.0/transforms/fa5aa4c62faa3bf135d387d1552e6d2b/transformed/room-runtime-2.6.1/res
-com.example.addressbook.app-resValues-32 /home/snayder/Escritorio/Practica3/app/build/generated/res/resValues/debug
-com.example.addressbook.app-packageDebugResources-33 /home/snayder/Escritorio/Practica3/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
-com.example.addressbook.app-packageDebugResources-34 /home/snayder/Escritorio/Practica3/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
-com.example.addressbook.app-debug-35 /home/snayder/Escritorio/Practica3/app/build/intermediates/merged_res/debug/mergeDebugResources
-com.example.addressbook.app-debug-36 /home/snayder/Escritorio/Practica3/app/src/debug/res
-com.example.addressbook.app-main-37 /home/snayder/Escritorio/Practica3/app/src/main/res
+com.example.addressbook.app-resValues-32 /home/snayder/Escritorio/Moviles/ZunigaSnayder/Practica3/app/build/generated/res/resValues/debug
+com.example.addressbook.app-packageDebugResources-33 /home/snayder/Escritorio/Moviles/ZunigaSnayder/Practica3/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.addressbook.app-packageDebugResources-34 /home/snayder/Escritorio/Moviles/ZunigaSnayder/Practica3/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.addressbook.app-debug-35 /home/snayder/Escritorio/Moviles/ZunigaSnayder/Practica3/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.addressbook.app-debug-36 /home/snayder/Escritorio/Moviles/ZunigaSnayder/Practica3/app/src/debug/res
+com.example.addressbook.app-main-37 /home/snayder/Escritorio/Moviles/ZunigaSnayder/Practica3/app/src/main/res

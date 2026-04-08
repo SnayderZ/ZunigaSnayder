@@ -18,6 +18,7 @@ import com.example.addressbook.data.ContactEntity;
 import com.example.addressbook.data.ContactRepository;
 import com.example.addressbook.viewmodel.ContactDetailViewModel;
 import com.example.addressbook.viewmodel.ContactDetailViewModelFactory;
+import com.google.android.material.snackbar.BaseTransientBottomBar;
 import com.google.android.material.snackbar.Snackbar;
 
 public class ContactDetailFragment extends Fragment {
@@ -120,9 +121,7 @@ public class ContactDetailFragment extends Fragment {
                             return;
                         }
                         if (rows > 0) {
-                            Snackbar.make(requireView(), R.string.contact_deleted,
-                                    Snackbar.LENGTH_LONG).show();
-                            listener.onContactDeleted();
+                            showDeleteSnackbarWithUndo(currentContact);
                         } else {
                             Snackbar.make(requireView(), R.string.contact_not_deleted,
                                     Snackbar.LENGTH_LONG).show();
@@ -130,6 +129,44 @@ public class ContactDetailFragment extends Fragment {
                     });
                 })
                 .show();
+    }
+
+    private void showDeleteSnackbarWithUndo(ContactEntity deletedContact) {
+        final boolean[] wasRestored = {false};
+
+        Snackbar snackbar = Snackbar.make(
+                requireActivity().findViewById(android.R.id.content),
+                R.string.contact_deleted_undo,
+                Snackbar.LENGTH_LONG
+        );
+
+        snackbar.setAction(R.string.undo, v -> {
+            wasRestored[0] = true;
+            repository.insert(deletedContact, newId -> {
+                if (!isAdded()) {
+                    return;
+                }
+                if (newId > 0) {
+                    deletedContact.setId(newId);
+                    currentContact = deletedContact;
+                    bindContact(deletedContact);
+                } else {
+                    Snackbar.make(requireView(), R.string.contact_not_added,
+                            Snackbar.LENGTH_LONG).show();
+                }
+            });
+        });
+
+        snackbar.addCallback(new BaseTransientBottomBar.BaseCallback<Snackbar>() {
+            @Override
+            public void onDismissed(Snackbar transientBottomBar, int event) {
+                if (!wasRestored[0] && listener != null) {
+                    listener.onContactDeleted();
+                }
+            }
+        });
+
+        snackbar.show();
     }
 
     private String valueOrPlaceholder(String value) {
