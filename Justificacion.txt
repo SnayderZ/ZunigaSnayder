@@ -1,0 +1,11 @@
+Ejercicio 1:
+
+Se realizo una validacion de espacios en la parte de "private void saveContact()" de la clase AddEditContactFragment eleji ese lugar porque en ese metodo se realiza el guardado del contacto y las validaciones, para limpiar los datos se usa:
+String phone = phoneRaw.replaceAll("[\\s-]", "");
+Esto remplaza todos los guiones y espacios con "" es decir los elimina, la variable phoneRaw es de esta linea:
+String phoneRaw = valueOf(phoneEditText).trim();
+Esta linea solo tiene el texto del campo pero sin espacios
+
+Ejercicio 2:
+
+Sevalida que si se edito maximo 1 fila se considera un cambio

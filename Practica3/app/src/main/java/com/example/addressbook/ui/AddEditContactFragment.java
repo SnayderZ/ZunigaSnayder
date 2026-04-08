@@ -146,7 +146,9 @@ public class AddEditContactFragment extends Fragment {
     private void saveContact() {
         String name = valueOf(nameEditText).trim();
         String email = valueOf(emailEditText).trim();
-        String phone = valueOf(phoneEditText).trim();
+        String phoneRaw = valueOf(phoneEditText).trim();
+        String phone = phoneRaw.replaceAll("[\\s-]", "");
+
         String zip = valueOf(zipEditText).trim();
         boolean isValid = true;
 
@@ -156,12 +158,10 @@ public class AddEditContactFragment extends Fragment {
             nameInputLayout.setError(getString(R.string.error_name_required));
             isValid = false;
         }
-
         if (!email.isEmpty() && !Patterns.EMAIL_ADDRESS.matcher(email).matches()) {
             emailInputLayout.setError(getString(R.string.error_email_invalid));
             isValid = false;
         }
-
         if (phone.isEmpty()) {
             phoneInputLayout.setError(getString(R.string.error_phone_required));
             isValid = false;
@@ -169,6 +169,7 @@ public class AddEditContactFragment extends Fragment {
             phoneInputLayout.setError(getString(R.string.error_phone_invalid));
             isValid = false;
         }
+
         if (zip.isEmpty()) {
             zipInputLayout.setError(getString(R.string.error_zip_required));
             isValid = false;
