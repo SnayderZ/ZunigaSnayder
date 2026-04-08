@@ -169,7 +169,6 @@ public class AddEditContactFragment extends Fragment {
             phoneInputLayout.setError(getString(R.string.error_phone_invalid));
             isValid = false;
         }
-
         if (zip.isEmpty()) {
             zipInputLayout.setError(getString(R.string.error_zip_required));
             isValid = false;
