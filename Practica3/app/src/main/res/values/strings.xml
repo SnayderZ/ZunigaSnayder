@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Address Book</string>
+    <string name="menuitem_edit">Edit</string>
+    <string name="menuitem_delete">Delete</string>
+    <string name="hint_name_required">Name (Required)</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_phone">Phone</string>
+    <string name="hint_street">Street</string>
+    <string name="hint_city">City</string>
+    <string name="hint_state">State</string>
+    <string name="hint_zip">ZIP Code</string>
+    <string name="label_name">Name</string>
+    <string name="label_email">Email</string>
+    <string name="label_phone">Phone</string>
+    <string name="label_street">Street</string>
+    <string name="label_city">City</string>
+    <string name="label_state">State</string>
+    <string name="label_zip">ZIP Code</string>
+    <string name="confirm_title">Are you sure?</string>
+    <string name="confirm_message">This will permanently delete the contact.</string>
+    <string name="button_cancel">Cancel</string>
+    <string name="button_delete">Delete</string>
+    <string name="contact_added">Contact added successfully.</string>
+    <string name="contact_not_added">Contact could not be added.</string>
+    <string name="contact_updated">Contact updated successfully.</string>
+    <string name="contact_not_updated">Contact could not be updated.</string>
+    <string name="contact_deleted">Contact deleted successfully.</string>
+    <string name="contact_not_deleted">Contact could not be deleted.</string>
+    <string name="add_contact">Add contact</string>
+    <string name="save_contact">Save contact</string>
+    <string name="empty_detail_message">Select a contact to see the details here.</string>
+    <string name="not_provided">Not provided</string>
+    <string name="error_name_required">Name is required.</string>
+</resources>

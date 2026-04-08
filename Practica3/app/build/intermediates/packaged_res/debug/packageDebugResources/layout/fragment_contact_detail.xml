@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/nameTextView"
+            style="@style/TextAppearance.AddressBook.Name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:text="@string/label_phone"
+            style="@style/TextAppearance.AddressBook.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/phoneTextView"
+            style="@style/Widget.AddressBook.ValueText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:autoLink="phone" />
+
+        <TextView
+            android:text="@string/label_email"
+            style="@style/TextAppearance.AddressBook.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:id="@+id/emailTextView"
+            style="@style/Widget.AddressBook.ValueText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:autoLink="email" />
+
+        <TextView
+            android:text="@string/label_street"
+            style="@style/TextAppearance.AddressBook.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:id="@+id/streetTextView"
+            style="@style/Widget.AddressBook.ValueText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:text="@string/label_city"
+            style="@style/TextAppearance.AddressBook.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:id="@+id/cityTextView"
+            style="@style/Widget.AddressBook.ValueText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:text="@string/label_state"
+            style="@style/TextAppearance.AddressBook.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:id="@+id/stateTextView"
+            style="@style/Widget.AddressBook.ValueText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:text="@string/label_zip"
+            style="@style/TextAppearance.AddressBook.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:id="@+id/zipTextView"
+            style="@style/Widget.AddressBook.ValueText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+    </LinearLayout>
+
+</ScrollView>
