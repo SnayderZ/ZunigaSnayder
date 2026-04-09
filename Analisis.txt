@@ -5,4 +5,4 @@ saveContact() este hara las verificaciones nesesarias de los campos, si hay algu
 
 3.La navegacion entre pestanias se realiza mediante los botones de la interfaz, se inicia en la MainActivity y mediante metodos Override se realizara las peticiones segun sea nesesario
 
-4. Si una aplicacion costosa se ejecuta en la UI, se hara muy lenta y muy probablemente depende de la cantidad de datos no se abrira o se cerrara.
+4. Si una aplicacion costosa se ejecuta en la UI, se hara muy lenta y muy probablemente depende de la cantidad de datos no se abrira o se cerrara, esto perjudica directamente a la experincia de usuario.
