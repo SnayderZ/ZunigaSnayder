@@ -1,0 +1,8 @@
+1. Al momento de guardar un contacto la clase que hara el proceso es AddEditContactFragment con el metodo
+saveContact() este hara las verificaciones nesesarias de los campos, si hay algun error no se guardara el contacto
+
+2. Los datos son almacenados por la clase AddEditContactFragment, por el metodo saveContact(), este crea una Entidad de tipo ContactEntity que almacena los datos obtenidos y ya validados, luego esa Entidad por medio del repositorio en este caso ContactRepository, con el metodo insert ubicado en la clase ContactRepository que se encargara de guardar los datos
+
+3.La navegacion entre pestanias se realiza mediante los botones de la interfaz, se inicia en la MainActivity y mediante metodos Override se realizara las peticiones segun sea nesesario
+
+4. Si una aplicacion costosa se ejecuta en la UI, se hara muy lenta y muy probablemente depende de la cantidad de datos no se abrira o se cerrara.

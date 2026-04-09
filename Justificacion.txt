@@ -8,4 +8,4 @@ Esta linea solo tiene el texto del campo pero sin espacios
 
 Ejercicio 2:
 
-Sevalida que si se edito maximo 1 fila se considera un cambio
+Se valida que si se edito maximo 1 fila se considera un cambio
